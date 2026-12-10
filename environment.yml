@@ -1,0 +1,17 @@
+name: biomed-toolkit
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - scikit-image
+  - scikit-learn
+  - matplotlib
+  - statsmodels
+  - tifffile
+  - imagecodecs
+  - pytest
+  - pip
+  - pip:
+      - pydeseq2>=0.4.12

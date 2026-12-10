@@ -1,0 +1,57 @@
+{
+  "rnaseq": {
+    "genes_in_matrix": 14599,
+    "genes_removed_lowcount": 4678,
+    "genes_tested_padj_notNA": 8382,
+    "DE_padj0.05": 1115,
+    "DE_padj0.05_lfc1_up": 117,
+    "DE_padj0.05_lfc1_down": 115,
+    "pasilla_log2FC": -1.868772376775808,
+    "pasilla_padj": 1.1081637812165269e-33,
+    "PC1_var": 0.5652506753520876,
+    "PC2_var": 0.30402440867075314,
+    "GO_up_terms_padj0.05": 36,
+    "GO_down_terms_padj0.05": 12,
+    "GO_rank_based_terms_padj0.05": 235
+  },
+  "nuclei": {
+    "benchmark_best_method": "Otsu",
+    "Li_F1_at_IoU0.5": 0.738,
+    "Li_mean_matched_IoU": 0.802,
+    "hela_nuclei": 268,
+    "hela_whole_cells": 256,
+    "gmm_G2_over_G1_intensity_ratio": 1.74,
+    "pct_G2M_like": 27.6
+  },
+  "ihc": {
+    "tissue_area_px": 220190,
+    "dab_positive_area_pct": 70.45,
+    "pct_high_positive": 14.0,
+    "pct_positive": 39.12,
+    "pct_low_positive": 17.33,
+    "pct_negative": 29.55,
+    "h_score": 137.57,
+    "n_nuclei": 295,
+    "n_nuclei_in_dab_pos": 163,
+    "dab_positive_cell_index_pct": 55.25,
+    "mean_dab_8bit_in_tissue": 133.57
+  },
+  "fundus": {
+    "skeleton_length_px": 6660.199,
+    "endpoints": 77,
+    "junctions": 60,
+    "mean_vessel_width_px": 4.606,
+    "branches_est": 128,
+    "fov_area_px": 366473,
+    "vessel_area_px": 26769,
+    "vessel_density_pct": 7.304,
+    "skeleton_length_density_px_per_kpx2": 18.174,
+    "optic_disc_y": 331,
+    "optic_disc_x": 126,
+    "scale": 0.5,
+    "ma_candidates_total": 74,
+    "ma_candidates_round": 16,
+    "ma_detected": 2
+  },
+  "runtime_s": 103.2
+}

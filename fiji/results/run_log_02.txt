@@ -1,0 +1,2 @@
+02 IHC | Fiji 2.18.0/1.54p
+H-score = 137.6 | DAB+ area = 70.5% | nuclei = 302

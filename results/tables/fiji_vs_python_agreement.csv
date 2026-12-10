@@ -1,0 +1,35 @@
+section,metric,fiji,python,tolerance,status,note
+nuclei,objects detected,103.0,108.0,rel 0.1,PASS,
+nuclei,F1 vs ground truth @IoU0.5,0.728,0.738,abs 0.08,PASS,
+nuclei,mean matched IoU vs GT,0.8,0.802,abs 0.05,PASS,
+nuclei,Fiji-vs-Python object F1,0.967,1.0,abs 0.2,PASS,object-level agreement between implementations
+nuclei,HeLa field 1: n nuclei,62.0,62.0,rel 0.15,PASS,
+nuclei,HeLa field 1: median area,572.5,564.0,rel 0.15,PASS,
+nuclei,HeLa field 1: median circularity,0.876,0.898,abs 0.08,PASS,ImageJ perimeter uses a different estimator than scikit-image
+nuclei,HeLa field 2: n nuclei,69.0,68.0,rel 0.15,PASS,
+nuclei,HeLa field 2: median area,600.0,571.0,rel 0.15,PASS,
+nuclei,HeLa field 2: median circularity,0.874,0.899,abs 0.08,PASS,ImageJ perimeter uses a different estimator than scikit-image
+nuclei,HeLa field 3: n nuclei,71.0,72.0,rel 0.15,PASS,
+nuclei,HeLa field 3: median area,569.0,541.5,rel 0.15,PASS,
+nuclei,HeLa field 3: median circularity,0.85,0.866,abs 0.08,PASS,ImageJ perimeter uses a different estimator than scikit-image
+nuclei,HeLa field 4: n nuclei,67.0,66.0,rel 0.15,PASS,
+nuclei,HeLa field 4: median area,591.0,569.5,rel 0.15,PASS,
+nuclei,HeLa field 4: median circularity,0.863,0.881,abs 0.08,PASS,ImageJ perimeter uses a different estimator than scikit-image
+nuclei,median N:C ratio (all fields),0.93,0.83,rel 0.2,PASS,
+ihc,ihc_Colour_1.tif: % pixels identical,100.0,100.0,abs 0.5,PASS,
+ihc,ihc_Colour_1.tif: max abs difference (grey levels),0.0,0.0,abs 1,PASS,
+ihc,ihc_Colour_2.tif: % pixels identical,100.0,100.0,abs 0.5,PASS,
+ihc,ihc_Colour_2.tif: max abs difference (grey levels),0.0,0.0,abs 1,PASS,
+ihc,tissue_area_px,220190.0,220190.0,rel 0.001,PASS,
+ihc,dab_positive_area_pct,70.451,70.451,rel 0.01,PASS,
+ihc,h_score,137.573,137.573,rel 0.01,PASS,
+ihc,n_nuclei,302.0,295.0,rel 0.15,PASS,
+fundus,fov_area_px,361387.0,366473.0,rel 0.03,PASS,
+fundus,vessel_density_pct,7.65,7.3,rel 0.25,PASS,Tubeness (Fiji) vs Sato multiscale (Python): moderate tolerance by design
+fundus,optic_disc_x,128.0,126.0,abs 15,PASS,
+fundus,optic_disc_y,327.0,331.0,abs 15,PASS,
+fundus,"junctions, same Fiji mask (counting method only)",88.0,89.0,rel 0.1,PASS,
+fundus,"branches, same Fiji mask (counting method only)",180.0,185.0,rel 0.1,PASS,
+fundus,junctions (different segmentations; informational),88.0,60.0,n/a,INFO,Tubeness vs multiscale Sato masks differ in small vessels; see same-mask rows
+microaneurysm,accepted detections,2.0,2.0,abs 0,PASS,
+microaneurysm,Python detections matched by Fiji (<=3 px),2.0,2.0,abs 0,PASS,

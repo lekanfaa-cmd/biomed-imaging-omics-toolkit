@@ -1,0 +1,12 @@
+ ,metric,value
+1,fov_area_px,361387.000
+2,vessel_area_px,27651.000
+3,vessel_density_pct,7.651
+4,skeleton_px,6828.000
+5,skeleton_length_density_px_per_kpx2,18.894
+6,branches,180.000
+7,junctions,88.000
+8,endpoints,94.000
+9,optic_disc_x,128.000
+10,optic_disc_y,327.000
+11,scale,0.500

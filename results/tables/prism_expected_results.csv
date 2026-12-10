@@ -1,0 +1,37 @@
+prism_file,data_table,quantity,value,note
+01_rnaseq_pasilla_deseq2.pzfx,-,"DESeq2 genes padj<0.05 (reference, computed in Python)",1115,
+01_rnaseq_pasilla_deseq2.pzfx,-,"pasilla (ps) log2FC, positive control",-1.869,
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, ps: P (Holm-Sidak adj.)",0.0115,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, sesB: P (Holm-Sidak adj.)",0.0104,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, Kal1: P (Holm-Sidak adj.)",0.000764,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, SPARC: P (Holm-Sidak adj.)",0.0135,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, Ant2: P (Holm-Sidak adj.)",0.0135,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, Hml: P (Holm-Sidak adj.)",4.52e-05,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, CG3770: P (Holm-Sidak adj.)",0.00102,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, CG1544: P (Holm-Sidak adj.)",0.00308,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, CG6018: P (Holm-Sidak adj.)",0.00575,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, Ama: P (Holm-Sidak adj.)",0.0104,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, CG3168: P (Holm-Sidak adj.)",0.00427,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+01_rnaseq_pasilla_deseq2.pzfx,Top DE genes - normalised counts,"Welch t, CG15695: P (Holm-Sidak adj.)",0.0135,"Analyze > Multiple t tests, unpaired Welch, Holm-Sidak"
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,One-way ANOVA F,0.344,"DFn=3, DFd=264"
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,One-way ANOVA P,0.794,
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,Brown-Forsythe P,0.135,
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,Kruskal-Wallis H,0.492,
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,Kruskal-Wallis P,0.921,
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,Field 1: mean +/- SD (n),614.4 +/- 185.1 (62),
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,Field 2: mean +/- SD (n),663.9 +/- 443.9 (68),
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,Field 3: mean +/- SD (n),664.1 +/- 310.6 (72),
+02_nuclear_morphometry_hela.pzfx,Nuclear area by field,Field 4: mean +/- SD (n),648.6 +/- 275.1 (66),
+02_nuclear_morphometry_hela.pzfx,N:C ratio by field,Kruskal-Wallis P,0.0457,
+02_nuclear_morphometry_hela.pzfx,Area vs DNA content (XY),Pearson r,0.9758,
+02_nuclear_morphometry_hela.pzfx,Area vs DNA content (XY),Linear regression slope,184.9077,
+02_nuclear_morphometry_hela.pzfx,Area vs DNA content (XY),R squared,0.9521,
+03_ihc_dab_quantification.pzfx,DAB area vs nuclear density (XY),Spearman r,-0.6676,
+03_ihc_dab_quantification.pzfx,DAB area vs nuclear density (XY),Spearman P,0.00471,
+03_ihc_dab_quantification.pzfx,DAB area vs nuclear density (XY),Pearson r,-0.7735,
+03_ihc_dab_quantification.pzfx,Tile H-score (column),mean +/- SD (n=16),127.2 +/- 69.1,
+03_ihc_dab_quantification.pzfx,Tile H-score (column),median [IQR],151.4 [80.7-176.3],
+03_ihc_dab_quantification.pzfx,DAB area: upper vs lower tiles,Mann-Whitney U,55.0,
+03_ihc_dab_quantification.pzfx,DAB area: upper vs lower tiles,Mann-Whitney P (exact),0.0148,
+04_fundus_vessel_morphometry.pzfx,MA candidate contrast by decision,Mann-Whitney P,0.0058,
+04_fundus_vessel_morphometry.pzfx,Length density by quadrant,nasal / temporal ratio,1.799,"descriptive, n=1 eye"

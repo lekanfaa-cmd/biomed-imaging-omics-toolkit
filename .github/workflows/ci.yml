@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Reproduce full pipeline
+        run: python scripts/run_pipeline.py
+      - name: Unit tests
+        run: pytest -q
+      - name: Fiji/Python agreement report (skips checks until Fiji outputs are committed)
+        run: python scripts/compare_fiji_python.py

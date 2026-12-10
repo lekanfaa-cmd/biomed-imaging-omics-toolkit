@@ -1,0 +1,2 @@
+04 microaneurysms | Fiji 2.18.0/1.54p
+5 candidate maxima, 2 accepted as microaneurysms

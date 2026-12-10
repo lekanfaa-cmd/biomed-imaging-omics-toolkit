@@ -1,0 +1,2 @@
+03 fundus | Fiji 2.18.0/1.54p
+Vessel density 7.65% | branches 180 | junctions 88 | optic disc (128,327)

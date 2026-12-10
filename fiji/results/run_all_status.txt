@@ -1,0 +1,6 @@
+ImageJ 2.18.0/1.54p | started 2026-12-10 10:31:21
+01_nuclei_segmentation_morphometry.ijm | finished in 2.0 s | return=0
+02_ihc_colour_deconvolution.ijm | finished in 1.4 s | return=0
+03_retinal_vessel_analysis.ijm | finished in 2.6 s | return=0
+04_microaneurysm_detection.ijm | finished in 0.1 s | return=0
+ALL DONE 2026-12-10 10:31:27

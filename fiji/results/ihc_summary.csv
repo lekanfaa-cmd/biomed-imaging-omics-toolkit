@@ -1,0 +1,11 @@
+ ,metric,value
+1,tissue_area_px,220190.000
+2,dab_positive_area_pct,70.451
+3,pct_high_positive,14.003
+4,pct_positive,39.116
+5,pct_low_positive,17.332
+6,pct_negative,29.549
+7,h_score,137.573
+8,n_nuclei,302.000
+9,n_nuclei_in_dab_pos,164.000
+10,dab_positive_cell_index_pct,54.305

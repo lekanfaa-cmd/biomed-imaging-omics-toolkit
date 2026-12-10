@@ -1,0 +1,7 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+Field 1,Field 2,49.4777,0.8152,-95.8656,194.821,False
+Field 1,Field 3,49.7195,0.8067,-93.6854,193.1244,False
+Field 1,Field 4,34.2019,0.9307,-112.188,180.5917,False
+Field 2,Field 3,0.2418,1.0,-139.7224,140.2061,False
+Field 2,Field 4,-15.2758,0.9926,-158.2968,127.7451,False
+Field 3,Field 4,-15.5177,0.992,-156.5683,125.533,False

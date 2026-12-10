@@ -1,0 +1,6 @@
+01 nuclei | ImageJ 2.18.0/1.54p | threshold=Li | minArea=40
+Benchmark image: 103 nuclei detected (ground truth contains 125)
+Field 1: 62 nuclei (edge-excluded), 66 whole cells with N:C ratio
+Field 2: 69 nuclei (edge-excluded), 66 whole cells with N:C ratio
+Field 3: 71 nuclei (edge-excluded), 70 whole cells with N:C ratio
+Field 4: 67 nuclei (edge-excluded), 68 whole cells with N:C ratio

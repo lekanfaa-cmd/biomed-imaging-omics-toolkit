@@ -1,0 +1,14 @@
+[project]
+name = "biomedtk"
+version = "1.0.0"
+description = "Fiji + GraphPad Prism + RNA-seq toolkit for quantitative biology and medical imaging"
+requires-python = ">=3.10"
+authors = [{name = "Francis Olamilekan Ajayi"}]
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
